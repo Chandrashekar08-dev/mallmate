@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" width="1000" height="700">
+  <rect x="0" y="0" width="1000" height="700" fill="#ECEEEB" />
+  <rect x="40" y="40" width="920" height="620" rx="16" fill="#FFFFFF" stroke="#C8CCC7" stroke-width="3" />
+  <!-- Corridors -->
+  <path d="M120 220 H880 M120 350 H880 M120 480 H880 M260 110 V590 M500 110 V590 M740 110 V590" stroke="#F0F2EF" stroke-width="44" stroke-linecap="round" fill="none" />
+  <!-- Atrium Void -->
+  <circle cx="500" cy="350" r="72" fill="#ECEEEB" stroke="#D7DBD5" stroke-width="2" />
+  <text x="500" y="388" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#5F6B73">Atrium Void</text>
+  <!-- Food Court & Cinema -->
+  <rect x="100" y="70" width="360" height="110" rx="10" fill="#F7F7F5" stroke="#D7DBD5" stroke-width="1.5" />
+  <text x="280" y="130" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="600" fill="#5F6B73">Food Court Wing</text>
+  <rect x="540" y="70" width="360" height="110" rx="10" fill="#F7F7F5" stroke="#D7DBD5" stroke-width="1.5" />
+  <text x="720" y="130" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="600" fill="#5F6B73">Cinema Wing</text>
+  <!-- South Units -->
+  <rect x="100" y="520" width="130" height="110" rx="8" fill="#F7F7F5" stroke="#D7DBD5" stroke-width="1.5" />
+  <rect x="290" y="520" width="170" height="110" rx="8" fill="#F7F7F5" stroke="#D7DBD5" stroke-width="1.5" />
+  <rect x="540" y="520" width="170" height="110" rx="8" fill="#F7F7F5" stroke="#D7DBD5" stroke-width="1.5" />
+  <rect x="770" y="520" width="130" height="110" rx="8" fill="#F7F7F5" stroke="#D7DBD5" stroke-width="1.5" />
+</svg>
